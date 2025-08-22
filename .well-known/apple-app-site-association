@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "APP ID",
+        "paths": ["/one_way", "/round_way", "/hourly", "/airport_rental", "/return_trip", "/offer"]
+      }
+    ]
+  }
+}
