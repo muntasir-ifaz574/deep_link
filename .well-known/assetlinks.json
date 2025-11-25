@@ -5,9 +5,9 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.garibook.user",
+      "package_name": "com.example.deeplink",
       "sha256_cert_fingerprints": [
-        "SHA256 KEY"
+        "BF:59:CC:07:42:E5:F1:58:9B:B2:44:A7:7C:F8:6F:F5:ED:BE:19:E2:6D:0D:0B:41:CD:9B:1E:77:61:3C:6C:91"
       ]
     }
   }
